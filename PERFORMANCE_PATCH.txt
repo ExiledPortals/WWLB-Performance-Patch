@@ -1,0 +1,16 @@
+What We Left Behind Performance Patch, for What We Left Behind 4.5.3
+
+This replaces jars/niko_morePlanetaryConditions.jar with a copy of the original that has two campaign frame time fixes applied. Nothing else in the mod is changed.
+
+1. Derelict escorts. An uninhabited market with the derelict escort condition only ever escorts the player's fleet, but every half to one day it still spawned every unspawned route fleet in its system (scavengers, patrols from other mods) just to look at them, and those fleets were then despawned again. Uninhabited markets now skip that step. Inhabited markets behave exactly as before.
+
+2. Bipartisan hypercloud terrain. While you are in a different location, the storm simulation of these clouds is paused. Their effects on fleets in that system still apply. Storms there die down while you are away and start up again when you arrive.
+
+No saved data changes, so saves load with or without the patch, and you can add or remove it at any time.
+
+To install, extract the zip into your Starsector mods folder and let it overwrite the jar in "What We Left Behind". To remove it, reinstall What We Left Behind 4.5.3. Updating What We Left Behind also removes the patch; only use this with version 4.5.3.
+
+What We Left Behind (More Planetary Conditions) is by Niko, with sprites by Khepht: https://github.com/nikothedude/MorePlanetaryConditions
+It is licensed under CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/), and so is this modified jar. This patch is not made or endorsed by Niko; please report problems you see with it installed to the patch, not to What We Left Behind.
+
+Patch source: https://github.com/ExiledPortals/WWLB-Performance-Patch
